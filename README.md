@@ -25,10 +25,10 @@ Strong mathematical foundation from MSU's Faculty of Computational Mathematics a
 
 ### What I work on
 
-- 📊 **Tabular ML** — gradient boosting, feature engineering, robust validation, probability calibration
-- 🔬 **Causal inference & uplift** — A/B testing, econometrics, treatment-effect estimation for pricing/LTV
-- ⚙️ **Production ML at scale** — PySpark/Hadoop pipelines, model deployment, monitoring & retraining
-- 💸 **Quantitative finance** — credit-portfolio modeling (Merton/PD), portfolio optimization, backtesting
+- **Tabular ML** — gradient boosting, feature engineering, robust validation, probability calibration
+- **Causal inference & uplift** — A/B testing, econometrics, treatment-effect estimation for pricing/LTV
+- **Production ML at scale** — PySpark/Hadoop pipelines, model deployment, monitoring & retraining
+- **Quantitative finance** — credit-portfolio modeling (Merton/PD), portfolio optimization, backtesting
 
 ### Tech
 
@@ -44,7 +44,7 @@ Strong mathematical foundation from MSU's Faculty of Computational Mathematics a
 
 ### Featured projects
 
-- **[credit-portfolio-management](https://github.com/MaximKiryakin/msu-theses)** — MSc thesis: credit-portfolio
+- **[credit-portfolio-management](https://github.com/MaximKiryakin/credit-portfolio-management)** — MSc thesis: credit-portfolio
   management under macroeconomic conditions. Default-probability estimation (Merton), macro forecasting,
   portfolio optimization, and backtesting.
 - **[markowitz-model](https://github.com/MaximKiryakin/markowitz-model)** — Modern Portfolio Theory: analytical
